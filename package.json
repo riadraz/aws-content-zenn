@@ -1,0 +1,24 @@
+{
+  "name": "aws-content-zenn",
+  "version": "1.0.0",
+  "description": "AWS技術コンテンツの作成 https://zenn.dev/riadraz",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/riadraz/aws-content-zenn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/riadraz/aws-content-zenn/issues"
+  },
+  "homepage": "https://github.com/riadraz/aws-content-zenn#readme",
+  "dependencies": {
+    "zenn-cli": "^0.5.2"
+  }
+}
